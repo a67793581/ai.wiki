@@ -24,3 +24,8 @@ https://github.com/CompVis/stable-diffusion
 
 歌曲生成
 https://github.com/MoonInTheRiver/DiffSinger
+
+大语言模型
+https://github.com/meta-llama/llama
+https://github.com/google-research/bert
+https://github.com/xai-org/grok-1
