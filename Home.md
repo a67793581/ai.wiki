@@ -9,6 +9,8 @@ ai技术
 成长方式
 ![image](https://github.com/a67793581/ai/assets/18513362/c2276cd4-9678-4ca9-bae7-ac1ff10e0e93)
 
+机器人
+https://www.coze.com/space/7351696087855890438/bot
 
 
 文字配音 语音合成
