@@ -5,6 +5,8 @@ ai技术
 设计图
 ![image](https://github.com/a67793581/ai/assets/18513362/78821262-89c2-4b6e-9cfc-291524be0555)
 ![image](https://github.com/a67793581/ai/assets/18513362/ef7f2a97-3fef-4cc6-9898-4903ab517295)
+![image](https://github.com/a67793581/ai/assets/18513362/c2276cd4-9678-4ca9-bae7-ac1ff10e0e93)
+
 
 
 文字配音 语音合成
