@@ -5,9 +5,10 @@ ai技术
 生态图
 ![image](https://github.com/a67793581/ai/assets/18513362/78821262-89c2-4b6e-9cfc-291524be0555)
 交互流程
-![image](https://github.com/a67793581/ai/assets/18513362/ef7f2a97-3fef-4cc6-9898-4903ab517295)
+![image](https://github.com/a67793581/ai/assets/18513362/68832792-c932-47f6-b70b-4360f4a4e4b0)
 成长方式
-![image](https://github.com/a67793581/ai/assets/18513362/c2276cd4-9678-4ca9-bae7-ac1ff10e0e93)
+![image](https://github.com/a67793581/ai/assets/18513362/65996dfe-65c5-4018-857a-cb6b54256518)
+
 
 机器人
 https://www.coze.com/space/7351696087855890438/bot
