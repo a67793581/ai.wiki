@@ -34,6 +34,9 @@ https://github.com/CompVis/stable-diffusion
 
 文生视频
 https://github.com/hpcaitech/Open-Sora?tab=readme-ov-file
+声音模型
+https://github.com/svc-develop-team/so-vits-svc/
+https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI
 
 歌曲合成
 https://github.com/MoonInTheRiver/DiffSinger
