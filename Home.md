@@ -12,6 +12,12 @@ ai技术
 
 人格机器人
 https://www.coze.com/space/7351696087855890438/bot
+![image](https://github.com/a67793581/ai/assets/18513362/7b18d181-9b1a-494c-8658-6345d3df9e79)
+![image](https://github.com/a67793581/ai/assets/18513362/444722c1-0415-47ac-83f5-6d2ef3d5b367)
+
+意图解析实践
+![image](https://github.com/a67793581/ai/assets/18513362/c5843e23-a986-4564-8461-e43662551fd0)
+
 
 
 文字配音 语音合成
