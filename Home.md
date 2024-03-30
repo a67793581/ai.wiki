@@ -21,6 +21,7 @@ https://voxify.ai/proyect
 Stable Diffusion
 https://github.com/AUTOMATIC1111/stable-diffusion-webui
 https://github.com/CompVis/stable-diffusion
+
 文生视频
 https://github.com/hpcaitech/Open-Sora?tab=readme-ov-file
 
