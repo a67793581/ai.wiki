@@ -10,7 +10,7 @@ ai技术
 ![image](https://github.com/a67793581/ai/assets/18513362/65996dfe-65c5-4018-857a-cb6b54256518)
 
 
-机器人
+人格机器人
 https://www.coze.com/space/7351696087855890438/bot
 
 
@@ -21,9 +21,13 @@ https://voxify.ai/proyect
 Stable Diffusion
 https://github.com/AUTOMATIC1111/stable-diffusion-webui
 https://github.com/CompVis/stable-diffusion
+文生视频
+https://github.com/hpcaitech/Open-Sora?tab=readme-ov-file
 
-歌曲生成
+歌曲合成
 https://github.com/MoonInTheRiver/DiffSinger
+歌声美化
+https://github.com/MoonInTheRiver/NeuralSVB
 
 大语言模型
 https://github.com/meta-llama/llama
