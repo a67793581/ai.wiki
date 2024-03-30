@@ -17,8 +17,8 @@ https://www.coze.com/space/7351696087855890438/bot
 
 意图解析实践
 ![image](https://github.com/a67793581/ai/assets/18513362/c5843e23-a986-4564-8461-e43662551fd0)
-
-
+实体机器人示例
+https://sketchfab.com/3d-models/set-of-robots-1124b3a3a15d4048aa6c35b01b5aae16
 
 文字配音 语音合成
 https://voxify.ai/proyect
