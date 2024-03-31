@@ -40,3 +40,7 @@ https://sketchfab.com/3d-models/set-of-robots-1124b3a3a15d4048aa6c35b01b5aae16
 https://www.coze.com/space/7351696087855890438/bot
 ![image](https://github.com/a67793581/ai/assets/18513362/7b18d181-9b1a-494c-8658-6345d3df9e79)
 ![image](https://github.com/a67793581/ai/assets/18513362/444722c1-0415-47ac-83f5-6d2ef3d5b367)
+
+AI分身
+GPT4分饰5个角色的6人狼人杀
+<img width="768" alt="Screenshot 2024-03-31 at 15 10 36" src="https://github.com/a67793581/ai/assets/57018742/96c645fa-c671-4116-a41e-0149d14f8ee4">
