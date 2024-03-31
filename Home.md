@@ -28,6 +28,7 @@ https://sketchfab.com/3d-models/set-of-robots-1124b3a3a15d4048aa6c35b01b5aae16
 - https://github.com/xai-org/grok-1
 
 记忆问题解决
+
 Transformer Models:
 Vaswani, A., et al. (2017). "Attention Is All You Need." 本文介绍了Transformer模型，该模型通过自注意力机制（Self-Attention）极大地提升了机器翻译和其他NLP任务的性能，也为后来的BERT等模型奠定了基础。
 BERT (Bidirectional Encoder Representations from Transformers):
