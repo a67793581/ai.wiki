@@ -27,6 +27,22 @@ https://sketchfab.com/3d-models/set-of-robots-1124b3a3a15d4048aa6c35b01b5aae16
 - https://github.com/google-research/bert
 - https://github.com/xai-org/grok-1
 
+
+合规性检查：详细了解并遵守目标市场的相关法律法规要求。
+第三方认证：考虑获得ISO/IEC 27001等国际安全标准认证，提高信任度。
+用户沟通：通过用户协议和隐私政策明确告知用户你的APP如何处理数据，如何保护用户隐私。
+技术措施：实施加密、匿名化等技术措施保护数据安全。
+1. 通用数据保护条例 (GDPR)
+
+2. 加州消费者隐私法案 (CCPA)
+
+3. 儿童在线隐私保护法 (COPPA)
+
+4. 个人信息保护法 (PIPL)
+
+5. 信息技术法 (IT Act)
+
+
 记忆问题解决
 
 Transformer Models:
